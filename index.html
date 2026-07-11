@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+<title>Minha Vida Financeira</title>
+
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Finanças" />
+<meta name="theme-color" content="#0E1B17" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<link rel="icon" href="data:image/png;base64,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" />
+
+<style>
+  html, body { margin:0; padding:0; background:#0E1B17; }
+  #root { min-height:100vh; }
+</style>
+
+<script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+<div id="root">
+  <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;color:#7C8F86;font-family:monospace;">carregando…</div>
+</div>
+
+<script type="text/babel" data-presets="react">
+const { useState, useEffect, useRef } = React;
+
+/* ---------- local storage shim (mirrors the Claude artifact storage API) ---------- */
+window.storage = {
+  get: async (key) => {
+    const v = localStorage.getItem(key);
+    if (v === null) return null;
+    return { key, value: v, shared: false };
+  },
+  set: async (key, value) => {
+    localStorage.setItem(key, value);
+    return { key, value, shared: false };
+  },
+  delete: async (key) => {
+    localStorage.removeItem(key);
+    return { key, deleted: true, shared: false };
+  },
+  list: async (prefix) => {
+    const keys = Object.keys(localStorage).filter((k) => !prefix || k.startsWith(prefix));
+    return { keys };
+  },
+};
+
+
+const fmt = (n) =>
+  (n ?? 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 2 });
+const uid = () => Math.random().toString(36).slice(2, 9);
+
+const EXPENSE_CATEGORIES = ["Moradia", "Alimentação", "Transporte", "Lazer", "Saúde", "Educação", "Assinaturas", "Outros"];
+
+const defaultState = {
+  banks: [
+    { id: "sicredi", name: "Sicredi", initialBalance: 0 },
+    { id: "inter", name: "Inter", initialBalance: 0 },
+  ],
+  transactions: [], // {id, type: 'expense'|'income'|'transfer', name, category, amount, bankId, toBankId, date}
+  investments: [],
+  crypto: [
+    { id: uid(), symbol: "BTC", qty: 0, price: 327500 },
+    { id: uid(), symbol: "ETH", qty: 0, price: 9180 },
+    { id: uid(), symbol: "SOL", qty: 0, price: 399 },
+  ],
+  salary: 0,
+  salarySchedule: [],
+  personalDebts: [],
+  card: {
+    limit: 0,
+    dueDay: 25,
+    debts: [],
+  },
+};
+
+const COLORS = {
+  bg: "#0E1B17",
+  surface: "#16281F",
+  border: "#2A3C33",
+  borderSoft: "#1E2E26",
+  text: "#EDE7DA",
+  textDim: "#B6C4BA",
+  muted: "#7C8F86",
+  mutedSoft: "#8FA396",
+  gold: "#C9A24B",
+  green: "#4FA187",
+  red: "#C1583B",
+  blue: "#5B8DB8",
+};
+
+function useStorage() {
+  const [state, setState] = useState(defaultState);
+  const [loaded, setLoaded] = useState(false);
+  const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    (async () => {
+      try {
+        const res = await window.storage.get("financas:data", false);
+        if (res && res.value) {
+          const saved = JSON.parse(res.value);
+          setState((prev) => ({ ...prev, ...saved }));
+        } else {
+          // migrate from previous versions if present
+          try {
+            const old = await window.storage.get("patrimonio-simples:data", false);
+            if (old && old.value) {
+              const o = JSON.parse(old.value);
+              setState((prev) => ({
+                ...prev,
+                investments: o.investments || prev.investments,
+                crypto: o.crypto || prev.crypto,
+                salary: o.salary ?? prev.salary,
+                transactions: (o.expenses || []).map((e) => ({
+                  id: e.id || uid(),
+                  type: "expense",
+                  name: e.name,
+                  category: e.category,
+                  amount: e.amount,
+                  bankId: "sicredi",
+                  date: new Date().toISOString().slice(0, 10),
+                })),
+              }));
+            }
+          } catch (e) {}
+        }
+      } catch (e) {}
+      setLoaded(true);
+    })();
+  }, []);
+
+  useEffect(() => {
+    if (!loaded) return;
+    setSaving(true);
+    const t = setTimeout(async () => {
+      try {
+        await window.storage.set("financas:data", JSON.stringify(state), false);
+      } catch (e) {
+        console.error(e);
+      }
+      setSaving(false);
+    }, 400);
+    return () => clearTimeout(t);
+  }, [state, loaded]);
+
+  return [state, setState, loaded, saving];
+}
+
+/* ---------- primitives ---------- */
+
+function Card({ children, style }) {
+  return (
+    <div style={{ background: COLORS.surface, border: `1px solid ${COLORS.border}`, borderRadius: 10, padding: 16, ...style }}>
+      {children}
+    </div>
+  );
+}
+
+function Num({ value, onChange, prefix, step = "0.01", width }) {
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+      {prefix && <span style={{ color: COLORS.mutedSoft, fontSize: 13 }}>{prefix}</span>}
+      <input
+        type="number"
+        step={step}
+        value={value}
+        onChange={(e) => onChange(e.target.valueAsNumber || 0)}
+        style={{
+          background: COLORS.bg,
+          border: `1px solid ${COLORS.border}`,
+          borderRadius: 6,
+          padding: "9px 10px",
+          color: COLORS.text,
+          fontFamily: "'IBM Plex Mono', monospace",
+          fontSize: 14,
+          width: width || 120,
+          outline: "none",
+        }}
+      />
+    </div>
+  );
+}
+
+function Text({ value, onChange, placeholder }) {
+  return (
+    <input
+      type="text"
+      value={value}
+      placeholder={placeholder}
+      onChange={(e) => onChange(e.target.value)}
+      style={{
+        background: COLORS.bg,
+        border: `1px solid ${COLORS.border}`,
+        borderRadius: 6,
+        padding: "9px 10px",
+        color: COLORS.text,
+        fontSize: 14,
+        outline: "none",
+        width: "100%",
+      }}
+    />
+  );
+}
+
+function IconBtn({ onClick, children = "✕" }) {
+  return (
+    <button
+      onClick={onClick}
+      style={{
+        background: "transparent",
+        border: `1px solid ${COLORS.border}`,
+        borderRadius: 6,
+        color: COLORS.textDim,
+        width: 30,
+        height: 30,
+        cursor: "pointer",
+        fontSize: 13,
+        flexShrink: 0,
+      }}
+    >
+      {children}
+    </button>
+  );
+}
+
+function GhostButton({ onClick, children }) {
+  return (
+    <button
+      onClick={onClick}
+      style={{
+        background: "transparent",
+        border: `1px solid ${COLORS.gold}`,
+        color: COLORS.gold,
+        borderRadius: 6,
+        padding: "9px 16px",
+        fontSize: 13,
+        cursor: "pointer",
+      }}
+    >
+      {children}
+    </button>
+  );
+}
+
+function SectionTitle({ children, sub }) {
+  return (
+    <div style={{ marginBottom: 14 }}>
+      <div style={{ fontFamily: "'Fraunces', serif", fontSize: 20, color: COLORS.text }}>{children}</div>
+      {sub && <div style={{ fontSize: 12, color: COLORS.muted, marginTop: 2 }}>{sub}</div>}
+    </div>
+  );
+}
+
+/* ---------- icons ---------- */
+
+function IconHome({ active }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={active ? COLORS.gold : COLORS.muted} strokeWidth="1.8">
+      <path d="M4 11.5 12 4l8 7.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M6 10v9h12v-9" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+function IconChart({ active }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={active ? COLORS.gold : COLORS.muted} strokeWidth="1.8">
+      <path d="M4 20V10M12 20V4M20 20v-7" strokeLinecap="round" />
+    </svg>
+  );
+}
+function IconWallet({ active }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={active ? COLORS.gold : COLORS.muted} strokeWidth="1.8">
+      <rect x="3" y="6" width="18" height="13" rx="2" />
+      <path d="M3 10h18" />
+      <circle cx="16.5" cy="14" r="1" fill={active ? COLORS.gold : COLORS.muted} stroke="none" />
+    </svg>
+  );
+}
+function IconCardSvg({ active }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={active ? COLORS.gold : COLORS.muted} strokeWidth="1.8">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M3 9.5h18M6.5 15h4" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+function IconPeople({ active }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={active ? COLORS.gold : COLORS.muted} strokeWidth="1.8">
+      <circle cx="9" cy="8" r="3" />
+      <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" strokeLinecap="round" />
+      <path d="M16 4.5a3 3 0 0 1 0 6M20 20c0-2.8-2-5.2-4.5-5.9" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+/* ---------- AI quick-add ---------- */
+
+async function parseTransactionWithAI(phrase) {
+  const system = `Você interpreta lançamentos financeiros ditos por um usuário brasileiro que tem duas contas bancárias — "sicredi" (onde cai o salário, banco padrão para gastos não especificados) e "inter" — e um cartão de crédito que ele só usa vinculado à conta Inter (mas o cartão de crédito é uma dívida separada, não sai direto do saldo do Inter).
+Responda APENAS com JSON válido, sem markdown, sem texto extra, num destes formatos:
+
+Gasto no débito (dinheiro saiu direto da conta): {"type":"expense","name":"descrição curta","category":"uma de: ${EXPENSE_CATEGORIES.join(", ")}","amount":numero,"bankId":"sicredi" ou "inter"}
+Compra no crédito (vai para a fatura do cartão, pode ser parcelada): {"type":"credit_purchase","name":"descrição curta","amount":numero (valor TOTAL da compra),"installments":numero de parcelas (1 se à vista)}
+Transferência entre as próprias contas (ex: "pix pra minha conta do inter", "mandei pro inter"): {"type":"transfer","name":"Transferência","amount":numero,"bankId":"banco de origem","toBankId":"banco de destino"}
+Entrada/receita (ex: "caiu o salário", "recebi 200 de fulano"): {"type":"income","name":"descrição","amount":numero,"bankId":"sicredi" ou "inter"}
+
+Regras importantes:
+- Se a frase mencionar a palavra "débito" sem especificar banco, use bankId "inter" (é onde ele usa o cartão de débito). Se mencionar outro banco explicitamente, respeite o que foi dito.
+- Se a frase mencionar "crédito", SEMPRE retorne type "credit_purchase", nunca "expense" — o valor não sai da conta, vira dívida no cartão.
+- "em quantas vezes", "Nx", "parcelado em N", "N vezes" definem installments. Se não houver menção de parcelamento numa compra no crédito, installments é 1.
+- amount em credit_purchase é sempre o valor TOTAL da compra, não o valor da parcela (a menos que o usuário diga claramente o valor de cada parcela e o total não seja mencionado — nesse caso multiplique parcela × installments para achar o total).
+- amount sempre positivo em reais. Se o banco não for mencionado num gasto ou receita fora do contexto de débito, use "sicredi". Numa transferência sem origem explícita, assuma origem "sicredi" e destino "inter". "NT" ou "conta própria" no contexto deste usuário significa a conta do Inter. Se não identificar valor, use 0.`;
+
+  const response = await fetch("https://api.anthropic.com/v1/messages", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model: "claude-sonnet-4-6",
+      max_tokens: 1000,
+      system,
+      messages: [{ role: "user", content: phrase }],
+    }),
+  });
+  const data = await response.json();
+  const text = (data.content || []).map((b) => b.text || "").join("").trim();
+  const clean = text.replace(/```json|```/g, "").trim();
+  return JSON.parse(clean);
+}
+
+function QuickAdd({ onAddTransaction, onAddCreditPurchase }) {
+  const [text, setText] = useState("");
+  const [status, setStatus] = useState("idle");
+  const [feedback, setFeedback] = useState(null);
+
+  const submit = async () => {
+    if (!text.trim()) return;
+    setStatus("loading");
+    setFeedback(null);
+    try {
+      const p = await parseTransactionWithAI(text.trim());
+
+      if (p.type === "credit_purchase") {
+        const total = Number(p.amount) || 0;
+        const installments = Math.max(1, Math.round(Number(p.installments) || 1));
+        const name = p.name || text.trim();
+        onAddCreditPurchase({ name, total, installments });
+        setFeedback(
+          installments > 1
+            ? `Compra de ${fmt(total)} em ${installments}x (${fmt(total / installments)} cada) lançada na fatura do cartão`
+            : `Compra de ${fmt(total)} lançada na fatura do cartão`
+        );
+        setText("");
+        setStatus("idle");
+        return;
+      }
+
+      const tx = {
+        id: uid(),
+        type: ["expense", "income", "transfer"].includes(p.type) ? p.type : "expense",
+        name: p.name || text.trim(),
+        category: EXPENSE_CATEGORIES.includes(p.category) ? p.category : "Outros",
+        amount: Number(p.amount) || 0,
+        bankId: p.bankId === "inter" ? "inter" : "sicredi",
+        toBankId: p.type === "transfer" ? (p.toBankId === "sicredi" ? "sicredi" : "inter") : undefined,
+        date: new Date().toISOString().slice(0, 10),
+      };
+      onAddTransaction(tx);
+      const bankName = tx.bankId === "inter" ? "Inter" : "Sicredi";
+      if (tx.type === "transfer") {
+        const toName = tx.toBankId === "inter" ? "Inter" : "Sicredi";
+        setFeedback(`Transferência de ${fmt(tx.amount)}: ${bankName} → ${toName}`);
+      } else if (tx.type === "income") {
+        setFeedback(`Entrada de ${fmt(tx.amount)} no ${bankName}`);
+      } else {
+        setFeedback(`Débito de ${fmt(tx.amount)} (${tx.category}) no ${bankName}`);
+      }
+      setText("");
+      setStatus("idle");
+    } catch (e) {
+      setStatus("error");
+    }
+  };
+
+  return (
+    <Card style={{ marginBottom: 20, borderColor: COLORS.gold }}>
+      <div style={{ fontSize: 12, color: COLORS.mutedSoft, marginBottom: 8, textTransform: "uppercase", letterSpacing: 1 }}>
+        Lançamento rápido — digite ou dite
+      </div>
+      <div style={{ display: "flex", gap: 8 }}>
+        <input
+          value={text}
+          onChange={(e) => setText(e.target.value)}
+          onKeyDown={(e) => e.key === "Enter" && submit()}
+          placeholder='Ex: "tênis 300 no crédito em 3x" ou "mercado 80 no débito"'
+          style={{
+            flex: 1,
+            background: COLORS.bg,
+            border: `1px solid ${COLORS.border}`,
+            borderRadius: 6,
+            padding: "10px 12px",
+            color: COLORS.text,
+            fontSize: 14,
+            outline: "none",
+          }}
+        />
+        <button
+          onClick={submit}
+          disabled={status === "loading"}
+          style={{
+            background: COLORS.gold,
+            border: "none",
+            borderRadius: 6,
+            padding: "0 16px",
+            color: "#0E1B17",
+            fontWeight: 600,
+            fontSize: 13,
+            cursor: status === "loading" ? "default" : "pointer",
+            opacity: status === "loading" ? 0.7 : 1,
+          }}
+        >
+          {status === "loading" ? "…" : "Lançar"}
+        </button>
+      </div>
+      <div style={{ fontSize: 11, color: COLORS.muted, marginTop: 6 }}>
+        Entende débito (sai do Inter), crédito (vai pra fatura, com parcelas), transferências e entradas. Use o microfone do teclado pra ditar.
+      </div>
+      {feedback && <div style={{ fontSize: 12, color: COLORS.green, marginTop: 6 }}>✓ {feedback}</div>}
+      {status === "error" && (
+        <div style={{ fontSize: 12, color: COLORS.red, marginTop: 6 }}>
+          Não consegui interpretar. Tente algo como "mercado 120 no sicredi".
+        </div>
+      )}
+    </Card>
+  );
+}
+
+/* ---------- app ---------- */
+
+function FinancasApp() {
+  const [state, setState, loaded, saving] = useStorage();
+  const [months, setMonths] = useState(12);
+  const [tab, setTab] = useState("home");
+  const [selectedMonth, setSelectedMonth] = useState(() => {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+  });
+  const [showAllMonths, setShowAllMonths] = useState(false);
+
+  const updateBank = (id, patch) =>
+    setState((s) => ({ ...s, banks: s.banks.map((b) => (b.id === id ? { ...b, ...patch } : b)) }));
+
+  const addTx = (tx) => setState((s) => ({ ...s, transactions: [tx, ...s.transactions] }));
+  const updateTx = (id, patch) =>
+    setState((s) => ({ ...s, transactions: s.transactions.map((t) => (t.id === id ? { ...t, ...patch } : t)) }));
+  const removeTx = (id) => setState((s) => ({ ...s, transactions: s.transactions.filter((t) => t.id !== id) }));
+
+  const updateInv = (id, patch) =>
+    setState((s) => ({ ...s, investments: s.investments.map((i) => (i.id === id ? { ...i, ...patch } : i)) }));
+  const addInv = () =>
+    setState((s) => ({ ...s, investments: [...s.investments, { id: uid(), name: "Novo investimento", amount: 0, rate: 0, reinvest: false }] }));
+  const removeInv = (id) => setState((s) => ({ ...s, investments: s.investments.filter((i) => i.id !== id) }));
+
+  const updateCrypto = (id, patch) =>
+    setState((s) => ({ ...s, crypto: s.crypto.map((c) => (c.id === id ? { ...c, ...patch } : c)) }));
+
+  const updateSalarySlot = (id, patch) =>
+    setState((s) => ({ ...s, salarySchedule: s.salarySchedule.map((p) => (p.id === id ? { ...p, ...patch } : p)) }));
+  const addSalarySlot = () =>
+    setState((s) => ({ ...s, salarySchedule: [...s.salarySchedule, { id: uid(), label: "Novo recebimento", day: 1, amount: 0 }] }));
+  const removeSalarySlot = (id) =>
+    setState((s) => ({ ...s, salarySchedule: s.salarySchedule.filter((p) => p.id !== id) }));
+
+  const addPersonalDebt = () =>
+    setState((s) => ({ ...s, personalDebts: [...s.personalDebts, { id: uid(), name: "", amount: 0 }] }));
+  const updatePersonalDebt = (id, patch) =>
+    setState((s) => ({ ...s, personalDebts: s.personalDebts.map((d) => (d.id === id ? { ...d, ...patch } : d)) }));
+  const removePersonalDebt = (id) =>
+    setState((s) => ({ ...s, personalDebts: s.personalDebts.filter((d) => d.id !== id) }));
+
+  const addCreditPurchase = ({ name, total, installments }) => {
+    const perInstallment = Math.round((total / installments) * 100) / 100;
+    const newDebts = Array.from({ length: installments }, (_, i) => ({
+      id: uid(),
+      name: installments > 1 ? `${name} (${i + 1}/${installments})` : name,
+      amount: perInstallment,
+    }));
+    setState((s) => ({ ...s, card: { ...s.card, debts: [...s.card.debts, ...newDebts] } }));
+  };
+
+  const updateCard = (patch) => setState((s) => ({ ...s, card: { ...s.card, ...patch } }));
+  const addDebt = () =>
+    setState((s) => ({ ...s, card: { ...s.card, debts: [...s.card.debts, { id: uid(), name: "", amount: 0 }] } }));
+  const updateDebt = (id, patch) =>
+    setState((s) => ({ ...s, card: { ...s.card, debts: s.card.debts.map((d) => (d.id === id ? { ...d, ...patch } : d)) } }));
+  const removeDebt = (id) =>
+    setState((s) => ({ ...s, card: { ...s.card, debts: s.card.debts.filter((d) => d.id !== id) } }));
+
+  if (!loaded) {
+    return (
+      <div style={{ background: COLORS.bg, minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", color: COLORS.muted, fontFamily: "'IBM Plex Mono', monospace" }}>
+        carregando…
+      </div>
+    );
+  }
+
+  /* ---- computed ---- */
+  const bankBalance = (bankId) => {
+    const bank = state.banks.find((b) => b.id === bankId);
+    let bal = Number(bank?.initialBalance) || 0;
+    state.transactions.forEach((t) => {
+      const amt = Number(t.amount) || 0;
+      if (t.type === "expense" && t.bankId === bankId) bal -= amt;
+      if (t.type === "income" && t.bankId === bankId) bal += amt;
+      if (t.type === "transfer") {
+        if (t.bankId === bankId) bal -= amt;
+        if (t.toBankId === bankId) bal += amt;
+      }
+    });
+    return bal;
+  };
+
+  const shiftMonth = (delta) => {
+    const [y, m] = selectedMonth.split("-").map(Number);
+    const d = new Date(y, m - 1 + delta, 1);
+    setSelectedMonth(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`);
+  };
+  const monthLabel = (() => {
+    const [y, m] = selectedMonth.split("-").map(Number);
+    const d = new Date(y, m - 1, 1);
+    const label = d.toLocaleDateString("pt-BR", { month: "long", year: "numeric" });
+    return label.charAt(0).toUpperCase() + label.slice(1);
+  })();
+
+  const txFiltered = showAllMonths
+    ? state.transactions
+    : state.transactions.filter((t) => (t.date || "").slice(0, 7) === selectedMonth);
+
+  const expenses = txFiltered.filter((t) => t.type === "expense");
+  const totalExpenses = expenses.reduce((s, e) => s + (Number(e.amount) || 0), 0);
+  const totalIncome = txFiltered.filter((t) => t.type === "income").reduce((s, e) => s + (Number(e.amount) || 0), 0);
+  const monthlySalary = (state.salarySchedule || []).reduce((s, p) => s + (Number(p.amount) || 0), 0);
+  const saldoMensal = monthlySalary + totalIncome - totalExpenses;
+
+  const expensesByCategory = EXPENSE_CATEGORIES.map((cat) => ({
+    cat,
+    total: expenses.filter((e) => e.category === cat).reduce((s, e) => s + (Number(e.amount) || 0), 0),
+  })).filter((c) => c.total > 0);
+
+  const totalInvested = state.investments.reduce((s, i) => s + (Number(i.amount) || 0), 0);
+  const monthlyIncomeInv = state.investments.reduce((s, i) => s + (Number(i.amount) || 0) * ((Number(i.rate) || 0) / 100), 0);
+  const projection = (i) => {
+    const amt = Number(i.amount) || 0;
+    const rate = (Number(i.rate) || 0) / 100;
+    if (i.reinvest) return amt * Math.pow(1 + rate, months);
+    return amt + amt * rate * months;
+  };
+  const totalProjected = state.investments.reduce((s, i) => s + projection(i), 0);
+
+  const cryptoValue = state.crypto.reduce((s, c) => s + (Number(c.qty) || 0) * (Number(c.price) || 0), 0);
+  const totalBanks = state.banks.reduce((s, b) => s + bankBalance(b.id), 0);
+  const totalDebts = state.card.debts.reduce((s, d) => s + (Number(d.amount) || 0), 0);
+  const totalPersonalDebts = (state.personalDebts || []).reduce((s, d) => s + (Number(d.amount) || 0), 0);
+  const totalPatrimonio = totalInvested + cryptoValue + totalBanks - totalDebts - totalPersonalDebts;
+  const limiteDisponivel = (Number(state.card.limit) || 0) - totalDebts;
+
+  const bankName = (id) => state.banks.find((b) => b.id === id)?.name || id;
+
+  /* ---- next card due date projection ---- */
+  const today = new Date();
+  const dueDay = Number(state.card.dueDay) || 25;
+  let dueDate = new Date(today.getFullYear(), today.getMonth(), dueDay);
+  if (today.getDate() > dueDay) dueDate = new Date(today.getFullYear(), today.getMonth() + 1, dueDay);
+  const daysUntilDue = Math.max(0, Math.round((dueDate - today) / 86400000));
+
+  const upcomingIncome = (state.salarySchedule || [])
+    .filter((p) => {
+      const day = Number(p.day) || 0;
+      // payment falls between today and the due date, within the same due cycle
+      if (dueDate.getMonth() === today.getMonth()) return day >= today.getDate() && day <= dueDay;
+      // due date rolled to next month: count remaining days this month + days up to dueDay next month
+      return day >= today.getDate() || day <= dueDay;
+    })
+    .reduce((s, p) => s + (Number(p.amount) || 0), 0);
+
+  const nextInvoice = state.card.debts[0];
+  const sicrediBalance = bankBalance("sicredi");
+  const projectedBalance = sicrediBalance + upcomingIncome;
+  const shortfall = nextInvoice ? projectedBalance - (Number(nextInvoice.amount) || 0) : null;
+
+  const NAV = [
+    { id: "home", label: "Início", icon: IconHome },
+    { id: "budget", label: "Contas", icon: IconWallet },
+    { id: "card", label: "Cartão", icon: IconCardSvg },
+    { id: "debts", label: "Dívidas", icon: IconPeople },
+    { id: "invest", label: "Investir", icon: IconChart },
+  ];
+
+  return (
+    <div style={{ background: COLORS.bg, minHeight: "100vh", color: COLORS.text, fontFamily: "'Inter', sans-serif", paddingBottom: 86 }}>
+      <style>{`
+        @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+        * { box-sizing: border-box; }
+        input:focus, select:focus { border-color: ${COLORS.gold} !important; }
+        button { font-family: inherit; }
+      `}</style>
+
+      {/* Header */}
+      <div style={{ borderBottom: `1px solid ${COLORS.border}`, padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", position: "sticky", top: 0, background: COLORS.bg, zIndex: 5 }}>
+        <div style={{ fontFamily: "'Fraunces', serif", fontSize: 18 }}>Minha Vida Financeira</div>
+        <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 10, color: COLORS.muted, display: "flex", alignItems: "center", gap: 5 }}>
+          <span style={{ width: 6, height: 6, borderRadius: "50%", background: saving ? COLORS.gold : COLORS.green, display: "inline-block" }} />
+          {saving ? "salvando" : "sincronizado"}
+        </div>
+      </div>
+
+      <div style={{ padding: "20px", maxWidth: 720, margin: "0 auto" }}>
+        {/* ================= HOME ================= */}
+        {tab === "home" && (
+          <div>
+            <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, letterSpacing: 2, color: COLORS.muted, textTransform: "uppercase" }}>
+              Patrimônio total (bancos + investimentos + cripto − dívidas)
+            </div>
+            <div style={{ fontFamily: "'Fraunces', serif", fontSize: "clamp(34px, 8vw, 48px)", borderBottom: `2px solid ${COLORS.gold}`, display: "inline-block", paddingBottom: 4, marginBottom: 16, color: totalPatrimonio >= 0 ? COLORS.text : COLORS.red }}>
+              {fmt(totalPatrimonio)}
+            </div>
+
+            <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 20, fontSize: 12, color: COLORS.muted }}>
+              <span>Movimentação de:</span>
+              <IconBtn onClick={() => shiftMonth(-1)}>‹</IconBtn>
+              <span style={{ fontFamily: "'IBM Plex Mono', monospace", color: COLORS.textDim, minWidth: 110, textAlign: "center" }}>
+                {showAllMonths ? "todos os meses" : monthLabel}
+              </span>
+              <IconBtn onClick={() => shiftMonth(1)}>›</IconBtn>
+            </div>
+
+            {/* Banks */}
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginBottom: 10 }}>
+              {state.banks.map((b) => {
+                const bal = bankBalance(b.id);
+                return (
+                  <Card key={b.id}>
+                    <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>{b.name}</div>
+                    <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 18, color: bal >= 0 ? COLORS.green : COLORS.red, marginTop: 4 }}>
+                      {fmt(bal)}
+                    </div>
+                  </Card>
+                );
+              })}
+            </div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginBottom: 20 }}>
+              <Card>
+                <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Investido</div>
+                <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: COLORS.green, marginTop: 4 }}>{fmt(totalInvested)}</div>
+              </Card>
+              <Card>
+                <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Cripto</div>
+                <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: COLORS.green, marginTop: 4 }}>{fmt(cryptoValue)}</div>
+              </Card>
+              <Card>
+                <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Rendimento/mês</div>
+                <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: COLORS.gold, marginTop: 4 }}>{fmt(monthlyIncomeInv)}</div>
+              </Card>
+              <Card>
+                <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Dívidas cartão</div>
+                <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: totalDebts > 0 ? COLORS.red : COLORS.green, marginTop: 4 }}>{fmt(totalDebts)}</div>
+              </Card>
+              <Card>
+                <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Dívidas pessoais</div>
+                <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: totalPersonalDebts > 0 ? COLORS.red : COLORS.green, marginTop: 4 }}>{fmt(totalPersonalDebts)}</div>
+              </Card>
+            </div>
+
+            {saldoMensal < 0 && (
+              <div style={{ borderLeft: `3px solid ${COLORS.red}`, background: COLORS.surface, padding: "10px 14px", fontSize: 13.5, color: "#DDD6C7", borderRadius: "0 6px 6px 0", marginBottom: 10 }}>
+                Seus gastos já superaram suas entradas este mês.
+              </div>
+            )}
+            {limiteDisponivel < (Number(state.card.limit) || 0) * 0.2 && state.card.limit > 0 && (
+              <div style={{ borderLeft: `3px solid ${COLORS.gold}`, background: COLORS.surface, padding: "10px 14px", fontSize: 13.5, color: "#DDD6C7", borderRadius: "0 6px 6px 0" }}>
+                Atenção: menos de 20% do limite do cartão disponível.
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* ================= CONTAS / ORÇAMENTO ================= */}
+        {tab === "budget" && (
+          <div>
+            <SectionTitle sub="O salário cai na Sicredi. Ajuste o saldo inicial de cada banco uma vez; depois os lançamentos cuidam do resto.">
+              Contas Bancárias
+            </SectionTitle>
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginBottom: 20 }}>
+              {state.banks.map((b) => (
+                <Card key={b.id}>
+                  <div style={{ fontSize: 12, color: COLORS.mutedSoft, marginBottom: 6 }}>{b.name} — saldo inicial</div>
+                  <Num prefix="R$" step="50" value={b.initialBalance} onChange={(v) => updateBank(b.id, { initialBalance: v })} width={120} />
+                  <div style={{ fontSize: 12, color: COLORS.muted, marginTop: 8 }}>
+                    Saldo atual: <span style={{ fontFamily: "'IBM Plex Mono', monospace", color: bankBalance(b.id) >= 0 ? COLORS.green : COLORS.red }}>{fmt(bankBalance(b.id))}</span>
+                  </div>
+                </Card>
+              ))}
+            </div>
+
+            <SectionTitle sub="Cadastre os dias e valores de cada recebimento. O app soma tudo automaticamente.">
+              Recebimentos (quinzena)
+            </SectionTitle>
+            <Card style={{ marginBottom: 20 }}>
+              {state.salarySchedule.map((p) => (
+                <div key={p.id} style={{ display: "grid", gridTemplateColumns: "1.4fr 0.7fr 1fr auto", gap: 10, alignItems: "center", padding: "8px 0", borderBottom: `1px solid ${COLORS.borderSoft}` }}>
+                  <Text value={p.label} onChange={(v) => updateSalarySlot(p.id, { label: v })} />
+                  <div style={{ display: "flex", alignItems: "center", gap: 4 }}>
+                    <span style={{ fontSize: 11, color: COLORS.muted }}>dia</span>
+                    <Num value={p.day} onChange={(v) => updateSalarySlot(p.id, { day: v })} width={50} step="1" />
+                  </div>
+                  <Num prefix="R$" step="50" value={p.amount} onChange={(v) => updateSalarySlot(p.id, { amount: v })} width={110} />
+                  <IconBtn onClick={() => removeSalarySlot(p.id)} />
+                </div>
+              ))}
+              <div style={{ height: 10 }} />
+              <GhostButton onClick={addSalarySlot}>+ Adicionar recebimento</GhostButton>
+              <div style={{ marginTop: 12, fontFamily: "'IBM Plex Mono', monospace", fontSize: 15 }}>
+                Total mensal: <span style={{ color: COLORS.green }}>{fmt(monthlySalary)}</span>
+              </div>
+            </Card>
+
+            <SectionTitle>Lançamentos</SectionTitle>
+            <QuickAdd onAddTransaction={addTx} onAddCreditPurchase={addCreditPurchase} />
+
+            <Card style={{ marginBottom: 12, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, flexWrap: "wrap" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                <IconBtn onClick={() => shiftMonth(-1)}>‹</IconBtn>
+                <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 14, minWidth: 130, textAlign: "center" }}>
+                  {showAllMonths ? "Todos os meses" : monthLabel}
+                </div>
+                <IconBtn onClick={() => shiftMonth(1)}>›</IconBtn>
+              </div>
+              <button
+                onClick={() => setShowAllMonths((v) => !v)}
+                style={{
+                  background: "transparent",
+                  border: `1px solid ${showAllMonths ? COLORS.gold : COLORS.border}`,
+                  color: showAllMonths ? COLORS.gold : COLORS.textDim,
+                  borderRadius: 6,
+                  padding: "7px 12px",
+                  fontSize: 12,
+                  cursor: "pointer",
+                }}
+              >
+                {showAllMonths ? "Ver por mês" : "Ver todos"}
+              </button>
+            </Card>
+
+            <Card>
+              {txFiltered.length === 0 && (
+                <div style={{ fontSize: 13, color: COLORS.muted, padding: "10px 0" }}>Nenhum lançamento neste mês.</div>
+              )}
+              {txFiltered.map((t) => {
+                const isTransfer = t.type === "transfer";
+                const isIncome = t.type === "income";
+                return (
+                  <div key={t.id} style={{ display: "flex", gap: 10, alignItems: "center", padding: "10px 0", borderBottom: `1px solid ${COLORS.borderSoft}` }}>
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <div style={{ fontSize: 14, color: COLORS.text, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                        {t.name || "(sem descrição)"}
+                      </div>
+                      <div style={{ fontSize: 11, color: COLORS.muted, marginTop: 2 }}>
+                        {isTransfer
+                          ? `${bankName(t.bankId)} → ${bankName(t.toBankId)}`
+                          : `${bankName(t.bankId)}${t.type === "expense" ? " · " + (t.category || "Outros") : ""}`}
+                        {t.date ? ` · ${t.date.split("-").reverse().join("/")}` : ""}
+                      </div>
+                    </div>
+                    <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 14, color: isTransfer ? COLORS.blue : isIncome ? COLORS.green : COLORS.red, whiteSpace: "nowrap" }}>
+                      {isIncome ? "+" : isTransfer ? "⇄" : "−"} {fmt(t.amount)}
+                    </div>
+                    <IconBtn onClick={() => removeTx(t.id)} />
+                  </div>
+                );
+              })}
+            </Card>
+
+            {expensesByCategory.length > 0 && (
+              <>
+                <div style={{ height: 22 }} />
+                <SectionTitle sub={showAllMonths ? "Todos os meses" : monthLabel}>Gastos por categoria</SectionTitle>
+                <Card>
+                  {expensesByCategory.map((c) => (
+                    <div key={c.cat} style={{ display: "grid", gridTemplateColumns: "1fr auto", padding: "6px 0", borderBottom: `1px solid ${COLORS.borderSoft}`, fontSize: 13 }}>
+                      <span style={{ color: COLORS.textDim }}>{c.cat}</span>
+                      <span style={{ fontFamily: "'IBM Plex Mono', monospace", color: COLORS.red }}>{fmt(c.total)}</span>
+                    </div>
+                  ))}
+                  <div style={{ display: "grid", gridTemplateColumns: "1fr auto", paddingTop: 10, fontSize: 14 }}>
+                    <span style={{ color: COLORS.text }}>Total</span>
+                    <span style={{ fontFamily: "'IBM Plex Mono', monospace", color: COLORS.red }}>{fmt(totalExpenses)}</span>
+                  </div>
+                </Card>
+              </>
+            )}
+          </div>
+        )}
+
+        {/* ================= CARTÃO ================= */}
+        {tab === "card" && (
+          <div>
+            <SectionTitle sub="Cadastre seu limite e as dívidas/parcelas do cartão. Me passe seu extrato quando quiser que eu lance tudo aqui.">
+              Cartão de Crédito
+            </SectionTitle>
+
+            <QuickAdd onAddTransaction={addTx} onAddCreditPurchase={addCreditPurchase} />
+
+            {nextInvoice && (
+              <Card style={{ marginBottom: 20, borderColor: shortfall < 0 ? COLORS.red : COLORS.green }}>
+                <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1, marginBottom: 8 }}>
+                  Próximo vencimento — {nextInvoice.name || "fatura"}
+                </div>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 12 }}>
+                  <span style={{ fontFamily: "'Fraunces', serif", fontSize: 26 }}>{fmt(nextInvoice.amount)}</span>
+                  <span style={{ fontSize: 12, color: COLORS.muted }}>vence em {daysUntilDue} dia{daysUntilDue === 1 ? "" : "s"} (dia {dueDay})</span>
+                </div>
+                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 10, fontFamily: "'IBM Plex Mono', monospace", fontSize: 13 }}>
+                  <div>
+                    <div style={{ color: COLORS.muted, fontSize: 11 }}>Saldo Sicredi hoje</div>
+                    <div style={{ marginTop: 2 }}>{fmt(sicrediBalance)}</div>
+                  </div>
+                  <div>
+                    <div style={{ color: COLORS.muted, fontSize: 11 }}>+ Recebimentos até lá</div>
+                    <div style={{ color: COLORS.green, marginTop: 2 }}>{fmt(upcomingIncome)}</div>
+                  </div>
+                  <div>
+                    <div style={{ color: COLORS.muted, fontSize: 11 }}>Sobra após pagar</div>
+                    <div style={{ color: shortfall >= 0 ? COLORS.gold : COLORS.red, marginTop: 2 }}>{fmt(shortfall)}</div>
+                  </div>
+                </div>
+                {shortfall < 0 && (
+                  <div style={{ marginTop: 12, borderLeft: `3px solid ${COLORS.red}`, paddingLeft: 10, fontSize: 13, color: "#DDD6C7" }}>
+                    Vai faltar {fmt(Math.abs(shortfall))} pra cobrir essa fatura na Sicredi. Vale reforçar o caixa ou negociar antes do dia {dueDay}.
+                  </div>
+                )}
+              </Card>
+            )}
+
+            <Card style={{ marginBottom: 20 }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14 }}>
+                <span style={{ fontSize: 13, color: COLORS.mutedSoft }}>Limite total</span>
+                <Num prefix="R$" step="100" value={state.card.limit} onChange={(v) => updateCard({ limit: v })} width={130} />
+                <span style={{ fontSize: 13, color: COLORS.mutedSoft, marginLeft: 12 }}>Vencimento (dia)</span>
+                <Num value={state.card.dueDay} onChange={(v) => updateCard({ dueDay: v })} width={60} step="1" />
+              </div>
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 }}>
+                <div>
+                  <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Comprometido</div>
+                  <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: COLORS.red, marginTop: 4 }}>{fmt(totalDebts)}</div>
+                </div>
+                <div>
+                  <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Limite disponível</div>
+                  <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: limiteDisponivel >= 0 ? COLORS.green : COLORS.red, marginTop: 4 }}>{fmt(limiteDisponivel)}</div>
+                </div>
+              </div>
+              {state.card.limit > 0 && (
+                <div style={{ marginTop: 12 }}>
+                  <div style={{ height: 6, background: COLORS.borderSoft, borderRadius: 3, overflow: "hidden" }}>
+                    <div
+                      style={{
+                        height: "100%",
+                        width: `${Math.min(100, (totalDebts / state.card.limit) * 100)}%`,
+                        background: totalDebts / state.card.limit > 0.8 ? COLORS.red : COLORS.gold,
+                      }}
+                    />
+                  </div>
+                  <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 11, color: COLORS.muted, marginTop: 4 }}>
+                    {((totalDebts / state.card.limit) * 100).toFixed(0)}% do limite usado
+                  </div>
+                </div>
+              )}
+            </Card>
+
+            <SectionTitle>Dívidas e Faturas</SectionTitle>
+            <Card>
+              {state.card.debts.length === 0 && (
+                <div style={{ fontSize: 13, color: COLORS.muted, padding: "10px 0" }}>Nenhuma dívida cadastrada.</div>
+              )}
+              {state.card.debts.map((d) => (
+                <div key={d.id} style={{ display: "grid", gridTemplateColumns: "1fr auto auto", gap: 10, alignItems: "center", padding: "8px 0", borderBottom: `1px solid ${COLORS.borderSoft}` }}>
+                  <Text value={d.name} onChange={(v) => updateDebt(d.id, { name: v })} placeholder="Ex: Fatura julho, Parcela 3/10 celular" />
+                  <Num prefix="R$" step="10" value={d.amount} onChange={(v) => updateDebt(d.id, { amount: v })} width={110} />
+                  <IconBtn onClick={() => removeDebt(d.id)} />
+                </div>
+              ))}
+              <div style={{ height: 10 }} />
+              <GhostButton onClick={addDebt}>+ Adicionar dívida</GhostButton>
+            </Card>
+          </div>
+        )}
+
+        {/* ================= DÍVIDAS PESSOAIS ================= */}
+        {tab === "debts" && (
+          <div>
+            <SectionTitle sub="Dívidas com pessoas — separadas do cartão de crédito.">
+              Dívidas Pessoais
+            </SectionTitle>
+
+            <Card style={{ marginBottom: 20 }}>
+              <div style={{ fontSize: 11, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1 }}>Total devido</div>
+              <div style={{ fontFamily: "'Fraunces', serif", fontSize: 28, color: COLORS.red, marginTop: 4 }}>{fmt(totalPersonalDebts)}</div>
+            </Card>
+
+            <Card>
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr auto", gap: 10, fontSize: 10, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1, borderBottom: `1px solid ${COLORS.border}`, paddingBottom: 8, marginBottom: 4 }}>
+                <span>Credor</span>
+                <span>Valor devido</span>
+                <span></span>
+              </div>
+              {state.personalDebts.length === 0 && (
+                <div style={{ fontSize: 13, color: COLORS.muted, padding: "10px 0" }}>Nenhuma dívida pessoal cadastrada.</div>
+              )}
+              {state.personalDebts.map((d) => (
+                <div key={d.id} style={{ display: "grid", gridTemplateColumns: "1fr 1fr auto", gap: 10, alignItems: "center", padding: "8px 0", borderBottom: `1px solid ${COLORS.borderSoft}` }}>
+                  <Text value={d.name} onChange={(v) => updatePersonalDebt(d.id, { name: v })} placeholder="Nome de quem você deve" />
+                  <Num prefix="R$" step="50" value={d.amount} onChange={(v) => updatePersonalDebt(d.id, { amount: v })} width={120} />
+                  <IconBtn onClick={() => removePersonalDebt(d.id)} />
+                </div>
+              ))}
+              <div style={{ height: 10 }} />
+              <GhostButton onClick={addPersonalDebt}>+ Adicionar dívida pessoal</GhostButton>
+            </Card>
+          </div>
+        )}
+
+        {/* ================= INVESTIMENTOS ================= */}
+        {tab === "invest" && (
+          <div>
+            <SectionTitle>Investimentos de Renda</SectionTitle>
+            {state.investments.map((inv) => (
+              <Card key={inv.id} style={{ marginBottom: 12 }}>
+                <div style={{ display: "flex", gap: 10, alignItems: "center", marginBottom: 12 }}>
+                  <div style={{ flex: 1 }}>
+                    <Text value={inv.name} onChange={(v) => updateInv(inv.id, { name: v })} />
+                  </div>
+                  <IconBtn onClick={() => removeInv(inv.id)} />
+                </div>
+                <div style={{ display: "flex", gap: 20, flexWrap: "wrap", alignItems: "center" }}>
+                  <div>
+                    <div style={{ fontSize: 12, color: COLORS.mutedSoft, marginBottom: 4 }}>Valor investido</div>
+                    <Num prefix="R$" step="100" value={inv.amount} onChange={(v) => updateInv(inv.id, { amount: v })} />
+                  </div>
+                  <div>
+                    <div style={{ fontSize: 12, color: COLORS.mutedSoft, marginBottom: 4 }}>% ao mês</div>
+                    <Num value={inv.rate} onChange={(v) => updateInv(inv.id, { rate: v })} width={80} />
+                  </div>
+                  <label style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13, color: COLORS.textDim, cursor: "pointer" }}>
+                    <input type="checkbox" checked={inv.reinvest} onChange={(e) => updateInv(inv.id, { reinvest: e.target.checked })} />
+                    Reinveste
+                  </label>
+                  <div style={{ marginLeft: "auto", textAlign: "right" }}>
+                    <div style={{ fontSize: 12, color: COLORS.mutedSoft }}>Gera/mês</div>
+                    <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16, color: COLORS.green }}>
+                      {fmt((Number(inv.amount) || 0) * ((Number(inv.rate) || 0) / 100))}
+                    </div>
+                  </div>
+                </div>
+              </Card>
+            ))}
+            <GhostButton onClick={addInv}>+ Adicionar investimento</GhostButton>
+
+            <div style={{ height: 22 }} />
+            <Card>
+              <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 13, color: COLORS.textDim, marginBottom: 10 }}>
+                <span>Simular projeção em</span>
+                <Num value={months} onChange={setMonths} width={60} step="1" />
+                <span>meses</span>
+              </div>
+              <div style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 16 }}>
+                Total projetado: <span style={{ color: COLORS.gold }}>{fmt(totalProjected)}</span>
+              </div>
+              <div style={{ fontSize: 11, color: COLORS.muted, marginTop: 4 }}>Considera reinvestimento apenas onde marcado.</div>
+            </Card>
+
+            <div style={{ height: 1, background: COLORS.border, margin: "28px 0" }} />
+
+            <SectionTitle sub="Preços de referência de 11/jul/2026 — ajuste para atualizar a cotação.">
+              Carteira de Criptomoedas
+            </SectionTitle>
+            <Card>
+              <div style={{ display: "grid", gridTemplateColumns: "50px 1fr 1fr 1fr", gap: 10, fontSize: 10, color: COLORS.muted, textTransform: "uppercase", letterSpacing: 1, borderBottom: `1px solid ${COLORS.border}`, paddingBottom: 8, marginBottom: 4 }}>
+                <span>Moeda</span>
+                <span>Quantidade</span>
+                <span>Preço (R$)</span>
+                <span>Total</span>
+              </div>
+              {state.crypto.map((c) => (
+                <div key={c.id} style={{ display: "grid", gridTemplateColumns: "50px 1fr 1fr 1fr", gap: 10, alignItems: "center", padding: "10px 0", borderBottom: `1px solid ${COLORS.borderSoft}` }}>
+                  <span style={{ fontFamily: "'IBM Plex Mono', monospace", color: COLORS.gold }}>{c.symbol}</span>
+                  <Num value={c.qty} onChange={(v) => updateCrypto(c.id, { qty: v })} step="0.00000001" width={110} />
+                  <Num prefix="R$" value={c.price} onChange={(v) => updateCrypto(c.id, { price: v })} step="0.01" width={110} />
+                  <span style={{ fontFamily: "'IBM Plex Mono', monospace", color: COLORS.green, fontSize: 13 }}>{fmt((Number(c.qty) || 0) * (Number(c.price) || 0))}</span>
+                </div>
+              ))}
+              <div style={{ marginTop: 12, fontFamily: "'IBM Plex Mono', monospace", fontSize: 15 }}>
+                Total em cripto: <span style={{ color: COLORS.green }}>{fmt(cryptoValue)}</span>
+              </div>
+            </Card>
+          </div>
+        )}
+      </div>
+
+      {/* Bottom nav */}
+      <div
+        style={{
+          position: "fixed",
+          bottom: 0,
+          left: 0,
+          right: 0,
+          background: "rgba(14,27,23,0.95)",
+          backdropFilter: "blur(8px)",
+          borderTop: `1px solid ${COLORS.border}`,
+          display: "flex",
+          paddingBottom: "env(safe-area-inset-bottom, 0px)",
+        }}
+      >
+        {NAV.map((n) => {
+          const Icon = n.icon;
+          const active = tab === n.id;
+          return (
+            <button
+              key={n.id}
+              onClick={() => setTab(n.id)}
+              style={{
+                flex: 1,
+                background: "none",
+                border: "none",
+                padding: "10px 0 8px",
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                gap: 4,
+                cursor: "pointer",
+              }}
+            >
+              <Icon active={active} />
+              <span style={{ fontSize: 10, color: active ? COLORS.gold : COLORS.muted, letterSpacing: 0.3 }}>{n.label}</span>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+/* ---------- PIN lock ---------- */
+
+async function sha256(text) {
+  const enc = new TextEncoder().encode(text);
+  const buf = await crypto.subtle.digest("SHA-256", enc);
+  return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function PinGate() {
+  const [status, setStatus] = useState("checking"); // checking | setup | locked | unlocked
+  const [pin, setPin] = useState("");
+  const [confirmPin, setConfirmPin] = useState("");
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    const hash = localStorage.getItem("financas:pinhash");
+    setStatus(hash ? "locked" : "setup");
+  }, []);
+
+  const handleSetup = async () => {
+    if (pin.length !== 4) return setError("O PIN precisa ter 4 dígitos.");
+    if (pin !== confirmPin) return setError("Os PINs não são iguais.");
+    const hash = await sha256(pin);
+    localStorage.setItem("financas:pinhash", hash);
+    setStatus("unlocked");
+  };
+
+  const handleUnlock = async () => {
+    const hash = await sha256(pin);
+    const stored = localStorage.getItem("financas:pinhash");
+    if (hash === stored) {
+      setError("");
+      setStatus("unlocked");
+    } else {
+      setError("PIN incorreto.");
+      setPin("");
+    }
+  };
+
+  if (status === "checking") {
+    return (
+      <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", background: COLORS.bg, color: COLORS.muted, fontFamily: "monospace" }}>
+        carregando…
+      </div>
+    );
+  }
+
+  if (status === "unlocked") return <FinancasApp />;
+
+  const isSetup = status === "setup";
+
+  return (
+    <div style={{ minHeight: "100vh", background: COLORS.bg, color: COLORS.text, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: 24, fontFamily: "sans-serif" }}>
+      <div style={{ fontFamily: "serif", fontSize: 22, marginBottom: 6, color: COLORS.gold }}>Minha Vida Financeira</div>
+      <div style={{ fontSize: 13, color: COLORS.muted, marginBottom: 24, textAlign: "center" }}>
+        {isSetup ? "Crie um PIN de 4 dígitos para proteger o acesso" : "Digite seu PIN para entrar"}
+      </div>
+
+      <input
+        type="password"
+        inputMode="numeric"
+        maxLength={4}
+        value={pin}
+        onChange={(e) => setPin(e.target.value.replace(/\D/g, ""))}
+        placeholder="••••"
+        style={{
+          background: COLORS.surface,
+          border: `1px solid ${COLORS.border}`,
+          borderRadius: 8,
+          padding: "14px",
+          color: COLORS.text,
+          fontSize: 24,
+          textAlign: "center",
+          letterSpacing: 8,
+          width: 160,
+          marginBottom: isSetup ? 12 : 20,
+          outline: "none",
+        }}
+      />
+
+      {isSetup && (
+        <input
+          type="password"
+          inputMode="numeric"
+          maxLength={4}
+          value={confirmPin}
+          onChange={(e) => setConfirmPin(e.target.value.replace(/\D/g, ""))}
+          placeholder="confirme o PIN"
+          style={{
+            background: COLORS.surface,
+            border: `1px solid ${COLORS.border}`,
+            borderRadius: 8,
+            padding: "14px",
+            color: COLORS.text,
+            fontSize: 24,
+            textAlign: "center",
+            letterSpacing: 8,
+            width: 160,
+            marginBottom: 20,
+            outline: "none",
+          }}
+        />
+      )}
+
+      {error && <div style={{ color: COLORS.red, fontSize: 13, marginBottom: 14 }}>{error}</div>}
+
+      <button
+        onClick={isSetup ? handleSetup : handleUnlock}
+        style={{
+          background: COLORS.gold,
+          border: "none",
+          borderRadius: 8,
+          padding: "12px 32px",
+          color: "#0E1B17",
+          fontWeight: 600,
+          fontSize: 14,
+          cursor: "pointer",
+        }}
+      >
+        {isSetup ? "Criar PIN" : "Entrar"}
+      </button>
+
+      <div style={{ fontSize: 11, color: COLORS.muted, marginTop: 24, textAlign: "center", maxWidth: 260 }}>
+        Proteção básica local — se esquecer o PIN, é preciso limpar os dados do site nas configurações do Safari (isso apaga também os lançamentos salvos).
+      </div>
+    </div>
+  );
+}
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<PinGate />);
+</script>
+</body>
+</html>
